@@ -1,0 +1,18 @@
+
+enabled: true
+
+allowed_directories:
+  - core
+  - memory
+  - api
+  - ui
+  - tests
+
+restricted_directories:
+  - llm
+  - voice
+
+creator_confirmation_required: true
+run_tests_before_apply: true
+git_commit_after_apply: true
+max_file_size_kb: 512
