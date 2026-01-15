@@ -1,0 +1,63 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyd
+
+# =========================
+# Virtual environment
+# =========================
+venv/
+.env
+.env.*
+
+# =========================
+# Pytest / test artifacts
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Runtime / generated data
+# =========================
+*.db
+*.sqlite
+*.log
+
+# =========================
+# ML models / embeddings
+# =========================
+models/
+*.bin
+*.safetensors
+
+# =========================
+# Archives / backups
+# =========================
+*.bak
+*.old
+*.tmp
+
+# =========================
+# OS / File system
+# =========================
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# =========================
+# IDEs / Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Build / cache
+# =========================
+build/
+dist/
+*.egg-info/
